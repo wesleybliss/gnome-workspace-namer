@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="workspace-namer">
+  <schema id="org.gnome.shell.extensions.workspace-namer" path="/org/gnome/shell/extensions/workspace-namer/">
+    <key name="workspace-names" type="as">
+      <default>['Work', 'Personal', 'Gaming', 'Media']</default>
+      <summary>Workspace Names</summary>
+      <description>Array of custom names for workspaces.</description>
+    </key>
+  </schema>
+</schemalist>

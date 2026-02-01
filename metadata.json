@@ -1,0 +1,9 @@
+{
+  "name": "Workspace Namer",
+  "description": "Allows naming specific workspaces for easier identification in overview.",
+  "uuid": "workspace-namer@gammagamma.co",
+  "shell-version": [
+    "43"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.workspace-namer"
+}
